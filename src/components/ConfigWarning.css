@@ -1,0 +1,47 @@
+.config-warning {
+  display: flex;
+  gap: 16px;
+  padding: 24px;
+  margin: 20px;
+  background: #fff3cd;
+  border: 1px solid #ffc107;
+  border-radius: 12px;
+  color: #856404;
+}
+
+.warning-icon {
+  font-size: 32px;
+  flex-shrink: 0;
+}
+
+.warning-content h3 {
+  margin: 0 0 12px 0;
+  font-size: 18px;
+}
+
+.warning-content p {
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.warning-content ul {
+  margin: 12px 0;
+  padding-left: 20px;
+}
+
+.warning-content li {
+  margin: 6px 0;
+}
+
+.warning-content code {
+  background: rgba(0, 0, 0, 0.1);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: 'Consolas', 'Monaco', monospace;
+  font-size: 13px;
+}
+
+.hint {
+  opacity: 0.8;
+  font-style: italic;
+}
